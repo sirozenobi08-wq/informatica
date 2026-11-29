@@ -1,5 +1,5 @@
 from flask import Flask, render_template
-app= Flask(__name__)
+app = Flask(__name__, template_folder="progetto_viaggi/templates", static_folder="progetto_viaggi/static")
 
 @app.route("/")
 def homepage():
