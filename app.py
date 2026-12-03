@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request
 
 app = Flask(
     __name__,
@@ -30,9 +30,20 @@ def destinazioni():
 def chi_siamo():
     return render_template("chi_siamo.html", menu=menu)
 
-@app.route("/contatti")
+@app.route("/contatti", methods=["GET", "POST"])
 def contatti():
+
+    if request.method == "POST":
+        nome = request.form["nome"]
+
+        return render_template(
+            "contatti.html",
+            menu=menu,
+            nome=nome
+        )
+
     return render_template("contatti.html", menu=menu)
+
 
 if __name__ == "__main__":
     app.run(debug=True)
