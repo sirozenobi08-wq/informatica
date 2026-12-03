@@ -1,3 +1,11 @@
-{% extends "base.html"%}
-{% block contenuto %} 
-{% endblock %}
+{% extends "base.html" %}
+
+{% block contenuto %}
+
+<section class="rigaimmagini">
+    <img class="immagine" src="{{ url_for('static', filename='logo.jpg') }}">
+    <img class="immagine" src="{{ url_for('static', filename='ny.jpg') }}">
+    <img class="immagine" src="{{ url_for('static', filename='deserto.jpg') }}">
+</section>
+
+{% endblock %} 
