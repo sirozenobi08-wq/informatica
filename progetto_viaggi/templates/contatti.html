@@ -4,26 +4,30 @@
 
 <h2>Contattaci</h2>
 
-<form>
+<form method="POST">
 
     <label>Nome:</label>
-    <input type="text" placeholder="Inserisci il tuo nome">
+    <input type="text" name="nome" placeholder="Inserisci il tuo nome" required>
 
     <br><br>
 
     <label>Email:</label>
-    <input type="email" placeholder="Inserisci la tua email">
+    <input type="email" name="email" placeholder="Inserisci la tua email" required>
 
     <br><br>
 
     <label>Messaggio:</label>
     <br>
-    <textarea placeholder="Scrivi il tuo messaggio"></textarea>
+    <textarea name="messaggio" placeholder="Scrivi il tuo messaggio" required></textarea>
 
     <br><br>
 
-    <button type="button">Invia</button>
+    <button type="submit">Invia</button>
 
 </form>
+
+{% if nome %}
+    <h3>Grazie per averci contattato, {{ nome }}!</h3>
+{% endif %}
 
 {% endblock %}
