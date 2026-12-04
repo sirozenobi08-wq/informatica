@@ -61,26 +61,22 @@ border-radius: 9px;
     background: white;
     border: 3px solid black;
     box-sizing: border-box;
+    text-align: left;
 }
 
 .contenitore-contatti h2 {
-    text-align: left;
     font-size: 32px;
     text-transform: uppercase;
 }
 
-.form-contatti label {
-    display: block;
-    text-align: left;
+.contenitore-contatti label {
     font-size: 22px;
     font-weight: bold;
     text-transform: uppercase;
-    margin-bottom: 8px;
 }
 
-.form-contatti input,
-.form-contatti textarea {
-    display: block;
+.contenitore-contatti input,
+.contenitore-contatti textarea {
     width: 100%;
     padding: 12px;
     font-size: 18px;
@@ -89,15 +85,6 @@ border-radius: 9px;
     box-sizing: border-box;
 }
 
-.form-contatti textarea {
+.contenitore-contatti textarea {
     height: 180px;
-}
-
-.form-contatti button {
-    padding: 15px 35px;
-    font-size: 20px;
-    background: black;
-    color: white;
-    border: none;
-    cursor: pointer;
 }
