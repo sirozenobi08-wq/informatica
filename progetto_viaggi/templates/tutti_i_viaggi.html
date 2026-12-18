@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="tutti-viaggi">
+
+    <div class="tipo-viaggio">
+        <h1>ON THE ROAD</h1>
+        <p>
+            La strada è parte del viaggio. Chilometri da percorrere,
+            panorami che cambiano e libertà di fermarsi dove si vuole.
+            Viaggi itineranti per scoprire il mondo senza fretta,
+            lasciandosi sorprendere da ogni tappa.
+        </p>
+
+        <img src="{{ url_for('static', filename='images/on_the_road.jpg') }}"
+             alt="Viaggio on the road">
+    </div>
+
+
+    <div class="tipo-viaggio">
+        <h1>TREKKING</h1>
+        <p>
+            Il mondo visto un passo alla volta. Sentieri, montagne,
+            panorami mozzafiato e percorsi immersi nella natura.
+            Viaggi dedicati a chi ama camminare, esplorare
+            e raggiungere luoghi speciali con le proprie gambe.
+        </p>
+
+        <img src="{{ url_for('static', filename='images/trekking.jpg') }}"
+             alt="Viaggio trekking">
+    </div>
+
+
+    <div class="tipo-viaggio">
+        <h1>CITY & CULTURE</h1>
+        <p>
+            Lasciarsi conquistare dalle città. Perdersi tra vicoli,
+            scoprire quartieri nascosti, assaggiare piatti tipici
+            e conoscere culture, architetture e tradizioni diverse.
+            Ogni città ha una storia da raccontare.
+        </p>
+
+        <img src="{{ url_for('static', filename='images/city.jpg') }}"
+             alt="Viaggio alla scoperta delle città">
+    </div>
+
+
+    <div class="tipo-viaggio">
+        <h1>WILD NATURE</h1>
+        <p>
+            Ritrovare il contatto con la natura. Paesaggi incontaminati,
+            foreste, cascate, montagne e luoghi che sembrano appartenere
+            a un altro mondo. Viaggi per immergersi nella bellezza
+            della natura e riscoprire il piacere di rallentare.
+        </p>
+
+        <img src="{{ url_for('static', filename='images/wild_nature.jpg') }}"
+             alt="Viaggio nella natura selvaggia">
+    </div>
+
+</section>
+
+{% endblock %}
